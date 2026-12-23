@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="899" height="676" viewBox="0 0 899 676" role="img">
+<title>Rehearse finds the one change that broke the tests and keeps the other five</title>
+<rect width="899" height="676" rx="12" fill="#0d1117"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="42" cy="20" r="6" fill="#febc2e"/><circle cx="62" cy="20" r="6" fill="#28c840"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e6edf3" xml:space="preserve">
+<text x="28.0" y="58" fill="#7ee787" textLength="8.4">$</text>
+<text x="44.9" y="58" textLength="345.6">rehearse --check &quot;npm test&quot; sh upgrade.sh</text>
+<text x="44.9" y="98" fill="#79c0ff" font-weight="700" textLength="75.9">Rehearsed</text>
+<text x="137.6" y="98" textLength="109.6">sh upgrade.sh</text>
+<text x="264.0" y="98" fill="#8b949e" textLength="33.7">0.0s</text>
+<text x="44.9" y="118" fill="#8b949e" textLength="286.6">Nothing in ~/shop has changed yet.</text>
+<text x="44.9" y="158" fill="#7ee787" font-weight="700" textLength="59.0">2 added</text>
+<text x="120.7" y="158" fill="#e3b341" font-weight="700" textLength="75.9">2 changed</text>
+<text x="213.5" y="158" fill="#ff7b72" font-weight="700" textLength="75.9">2 deleted</text>
+<text x="44.9" y="178" fill="#7ee787" textLength="92.7">+ README.md</text>
+<text x="188.2" y="178" fill="#8b949e" textLength="59.0">7 bytes</text>
+<text x="44.9" y="198" fill="#ff7b72" textLength="92.7">- notes.txt</text>
+<text x="188.2" y="198" fill="#8b949e" textLength="67.4">27 bytes</text>
+<text x="44.9" y="218" fill="#e3b341" textLength="118.0">~ src/greet.js</text>
+<text x="188.2" y="218" fill="#8b949e" textLength="160.2">37 bytes → 92 bytes</text>
+<text x="44.9" y="238" fill="#ff7b72" textLength="126.4">- src/legacy.js</text>
+<text x="188.2" y="238" fill="#8b949e" textLength="67.4">20 bytes</text>
+<text x="44.9" y="258" fill="#e3b341" textLength="118.0">~ src/price.js</text>
+<text x="188.2" y="258" fill="#8b949e" textLength="160.2">79 bytes → 71 bytes</text>
+<text x="44.9" y="278" fill="#7ee787" textLength="118.0">+ src/round.js</text>
+<text x="188.2" y="278" fill="#8b949e" textLength="67.4">50 bytes</text>
+<text x="44.9" y="318" font-weight="700" textLength="151.7">Before you keep it</text>
+<text x="44.9" y="338" fill="#ff7b72" font-weight="700" textLength="8.4">!</text>
+<text x="61.7" y="338" textLength="404.6">Git can&#x27;t restore your current version of 1 file</text>
+<text x="78.6" y="358" fill="#8b949e" textLength="75.9">notes.txt</text>
+<text x="44.9" y="398" font-weight="700" textLength="227.6">Blocked outside this folder</text>
+<text x="44.9" y="418" fill="#ff7b72" font-weight="700" textLength="8.4">×</text>
+<text x="61.7" y="418" textLength="118.0">Tried to write</text>
+<text x="78.6" y="438" fill="#8b949e" textLength="67.4">~/.zshrc</text>
+<text x="162.9" y="438" fill="#8b949e" textLength="50.6">(bash)</text>
+<text x="44.9" y="478" font-weight="700" textLength="42.1">Check</text>
+<text x="103.9" y="478" textLength="67.4">npm test</text>
+<text x="44.9" y="498" fill="#ff7b72" font-weight="700" textLength="219.2">✗ Passed before, fails now</text>
+<text x="44.9" y="518" textLength="75.9">Broken by</text>
+<text x="137.6" y="518" fill="#8b949e" textLength="193.9">(12 combinations tried)</text>
+<text x="78.6" y="538" fill="#ff7b72" font-weight="700" textLength="101.2">src/price.js</text>
+<text x="44.9" y="558" fill="#7ee787" textLength="320.3">✓ Without it, the other 5 changes pass</text>
+<text x="44.9" y="598" fill="#79c0ff" font-weight="700" textLength="25.3">[s]</text>
+<text x="78.6" y="598" textLength="168.6">keep the 5 that pass</text>
+<text x="272.5" y="598" fill="#79c0ff" font-weight="700" textLength="25.3">[k]</text>
+<text x="306.2" y="598" textLength="126.4">keep everything</text>
+<text x="457.9" y="598" fill="#79c0ff" font-weight="700" textLength="25.3">[v]</text>
+<text x="491.6" y="598" textLength="143.3">view line by line</text>
+<text x="660.2" y="598" fill="#79c0ff" font-weight="700" textLength="25.3">[d]</text>
+<text x="694.0" y="598" textLength="59.0">discard</text>
+<text x="778.3" y="598" fill="#79c0ff" font-weight="700" textLength="25.3">[l]</text>
+<text x="812.0" y="598" textLength="42.1">later</text>
+<text x="44.9" y="638" fill="#7ee787" textLength="101.2">Kept 5 files</text>
+<text x="154.4" y="638" textLength="244.5">in ~/shop. Changed your mind?</text>
+<text x="407.3" y="638" font-weight="700" textLength="160.2">rehearse undo w3qkq</text>
+</g></svg>
